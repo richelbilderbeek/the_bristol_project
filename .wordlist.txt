@@ -3,3 +3,4 @@ MSc
 Richèl
 pdf
 phenotypic
+codecov
