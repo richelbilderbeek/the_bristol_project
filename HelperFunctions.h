@@ -13,11 +13,14 @@
 //#define NDOT
 
 #include <iostream>
+#include <cmath>
+#include <algorithm>
+#include <iostream>
 #include <fstream>
 #include <sstream>
 #include <string>
 #include <vector>
-#include "gnuplot.h"
+#include "Gnuplot.h"
 #include "MeasurementsTable.h"
 #include "Enumerations.h"
 

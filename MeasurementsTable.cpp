@@ -7,6 +7,7 @@
  *
  */
 
+#include <unistd.h>
 #include "MeasurementsTable.h"
 
 
@@ -120,7 +121,7 @@ void MeasurementsTable::saveToMultipleFiles(const std::string& fileName) const
 	vectorToFile(mMeanBodySize,baseFileName+"BodySize.rda");
 	vectorToFile(mMeanReserves,baseFileName+"Reserves.rda");
 	vectorToFile(mMeanFoodIntake,baseFileName+"FoodIntake.rda");
-	VectorToFile(mMeanAllocation,baseFileName+"Partition.rda");
+	vectorToFile(mMeanAllocation,baseFileName+"Partition.rda");
 	vectorToFile("PopSize", mPopSize, "Resources" , mResources, baseFileName+"PopResScatter.rda");
 	vectorToFile("PopSize"       , mPopSize, 
 	             "Resources"     , mResources,

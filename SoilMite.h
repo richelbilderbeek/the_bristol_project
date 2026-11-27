@@ -14,7 +14,7 @@
 #include <vector>
 #include <assert.h>
 #include <string>
-#include "random.h"
+#include "Random.h"
 #include "FunctionsSingleton.h"
 #include "Enumerations.h"
 //----------------------------------------------------------------------------------

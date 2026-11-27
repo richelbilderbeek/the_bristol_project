@@ -7,6 +7,9 @@
  *
  */
 //----------------------------------------------------------------------------------
+#include <cmath>
+#include <algorithm>
+#include <iostream>
 #include "HelperFunctions.h"
 //----------------------------------------------------------------------------------
 //void dot(const std::string& debugMessage)
@@ -99,7 +102,7 @@ bool SafeMeanAndStdDev(const T * pArray, const int& arraysize, double &rMean, do
 	{
 		rMean = 0.0; 
 		rStdDev = 0.0;
-		cout("Arraysize must be larger then 1!");
+		std::cout << "Arraysize must be larger then 1!\n";
 		return false;
 	}
 }

@@ -55,7 +55,7 @@ void Experiment::execute() const
 	}
 
 	clock_t timeEnd = clock();
-	std::cout << "Simulation took " << (difftime(timeEnd,timeStart) / CLK_TCK) << " seconds." << std::endl;
+	std::cout << "Simulation took " << (difftime(timeEnd,timeStart) / CLOCKS_PER_SEC) << " seconds." << std::endl;
 	std::cout << "Program ended..." << std::endl;
 	
 	//Plotting output graphically

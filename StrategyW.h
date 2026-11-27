@@ -29,7 +29,7 @@
 #include <vector>
 #include <assert.h>
 #include "ParameterSets.h"
-#include "random.h"
+#include "Random.h"
 #include "HelperFunctions.h"
 
 //----------------------------------------------------------------------------------

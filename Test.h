@@ -11,8 +11,8 @@
 #define __TEST_H
 
 #include <iostream>
-#include "gnuplot.h"
-#include "random.h"
+#include "Gnuplot.h"
+#include "Random.h"
 
 void testGnuPlot3D();
 void testGnuPlotWindows();

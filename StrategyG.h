@@ -10,6 +10,9 @@
 #ifndef __STRATEGY_G_H
 #define __STRATEGY_G_H
 
+#include <cmath>
+#include <algorithm>
+#include <iostream>
 #include <memory>
 #include "ParameterSets.h"
 #include "HelperFunctions.h"

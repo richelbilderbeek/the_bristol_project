@@ -29,6 +29,9 @@
 #ifndef __STRATEGY_D_H
 #define __STRATEGY_D_H
 
+#include <cmath>
+#include <algorithm>
+#include <iostream>
 #include <fstream>
 #include <memory>
 #include "ParameterSets.h"

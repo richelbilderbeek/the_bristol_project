@@ -44,7 +44,7 @@
 #include "Enumerations.h"
 #include "HelperFunctions.h"
 #include "SimulationFile.h"
-#include "random.h"
+#include "Random.h"
 
 class FunctionsSingleton
 {
@@ -61,7 +61,7 @@ class FunctionsSingleton
 	double R(const double& x, const double& t) const { assert(mpR.get()!=NULL); return mpR->eval(x,t); }
 	double W(const double& s, const double& equalShare) const { assert(mpW.get()!=NULL); return mpW->eval(s,equalShare); }
 
-	std::vector<double> FunctionsSingleton::distributeResources(const std::vector<double>&, const double&) const;
+	std::vector<double> distributeResources(const std::vector<double>&, const double&) const;
 	/* 01-08-2005: Replaced by eval()
 	void distributeResources(const double& totalResources, std::vector<double>& vectorResources) const 
 	{ 
