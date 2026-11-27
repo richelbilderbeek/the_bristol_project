@@ -2,7 +2,7 @@
 site_name = "The Bristol Project"
 site_url = "https://richelbilderbeek.github.io/the_bristol_project/"
 repo_url = "https://github.com/richelbilderbeek/the_bristol_project"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
