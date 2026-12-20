@@ -10,5 +10,4 @@ tools](https://richelbilderbeek.github.io/tools/).
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/the_bristol_project)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
