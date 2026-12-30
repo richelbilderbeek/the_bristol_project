@@ -4,3 +4,9 @@ Richèl
 pdf
 phenotypic
 codecov
+CI
+GoatCounter
+Zensical
+ID
+GPL
+the_bristol_project
